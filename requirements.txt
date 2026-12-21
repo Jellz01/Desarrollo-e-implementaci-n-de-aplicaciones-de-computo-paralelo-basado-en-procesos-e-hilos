@@ -1,0 +1,5 @@
+# Python 3.12.10 (python.org) con Tkinter / Tk 8.6.16 incluido en la instalación.
+# La aplicación (GUI, simulación y multiprocessing) usa solo la biblioteca estándar.
+# Dependencias para generar gráficas e informe:
+matplotlib==3.11.2
+markdown==3.10
